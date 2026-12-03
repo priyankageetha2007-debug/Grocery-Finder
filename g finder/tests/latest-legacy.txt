@@ -1,0 +1,41 @@
+[1;33mStarting Grocery Finder Automated Test Suite...[0m
+
+[1;36m=== 1. Database Connection & Schema Verification ===[0m
+  [32m[PASS][0m PDO Database connection established to 'grocery_finder_test_9b3d3b5d5c24'
+  [32m[PASS][0m Table 'staff' exists with 2 row(s)
+  [32m[PASS][0m Table 'categories' exists with 20 row(s)
+  [32m[PASS][0m Table 'products' exists with 1060 row(s)
+  [32m[PASS][0m Table 'cart' exists with 0 row(s)
+  [32m[PASS][0m Table 'bills' exists with 0 row(s)
+  [32m[PASS][0m Table 'bill_items' exists with 0 row(s)
+  [32m[PASS][0m Table 'stock_logs' exists with 0 row(s)
+
+[1;36m=== 2. Authentication & Security Tests ===[0m
+  [32m[PASS][0m Admin authentication successful for username 'admin'
+  [32m[PASS][0m Employee authentication successful for username 'employee'
+  [32m[PASS][0m Rejected invalid password for 'admin'
+  [32m[PASS][0m Rejected non-existent username
+
+[1;36m=== 3. Catalog & Search Functionality ===[0m
+  [32m[PASS][0m Search query executed cleanly without PDO duplicate parameter errors (53 match(es) for 'Rice')
+
+[1;36m=== 4. Shopping Cart & Stock Verification ===[0m
+  [32m[PASS][0m Added 2 units of 'Fresh Farm Potatoes by Green Meadows - 2kg' to cart
+  [32m[PASS][0m Cart total count verified as 2 items
+  [32m[PASS][0m Correctly prevented adding quantity (125) exceeding live stock (25)
+
+[1;36m=== 5. Atomic Checkout & Transaction Verification ===[0m
+  [32m[PASS][0m Checkout transaction committed cleanly with invoice #GF-2026-D11D9D
+  [32m[PASS][0m Stock quantity deducted accurately from 25 to 23
+  [32m[PASS][0m Invoice bill_items snapshots recorded (1 item line(s))
+
+[1;36m=== 6. Employee Stock Update & Audit Log ===[0m
+  [32m[PASS][0m Updated stock for 'Farm Fresh Freshwater Rohu Fish Cut (Premium Select)' from 120 to 125
+  [32m[PASS][0m Audit log entry verified in 'stock_logs' table
+
+[1;36m=== 7. Admin Business Logic Guards ===[0m
+  [32m[PASS][0m Category dependency guard correctly identified 53 product(s) preventing unsafe category deletion
+
+[1;36m=== TEST SUITE RESULTS SUMMARY ===[0m
+[1;32mTotal Tests Passed: 22[0m
+[1;32mALL TESTS COMPLETED SUCCESSFULLY WITH 0 FAILURES![0m

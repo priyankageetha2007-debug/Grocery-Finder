@@ -1,0 +1,71 @@
+Isolated database: grocery_finder_test_9b3d3b5d5c24 (removed when finished)
+  47 PHP files checked
+[PASS] PHP syntax throughout application
+  Client behavior assertions passed
+[PASS] JavaScript syntax
+  22 existing assertions passed
+[PASS] Existing helper/database integration suite
+[PASS] Public page index.php
+[PASS] Public page products.php
+[PASS] Public page categories.php
+[PASS] Public page about.php
+[PASS] Public page contact.php
+[PASS] Public page cart.php
+[PASS] Public page login.php
+[PASS] Public page admin/login.php
+[PASS] Public page employee/login.php
+[PASS] Public page product-details.php?id=3
+[PASS] Catalog query products.php?q=Rice
+[PASS] Catalog query products.php?category=1
+[PASS] Catalog query products.php?aisle=Aisle+04
+[PASS] Catalog query products.php?q=doesnotexist_xyz
+[PASS] Catalog query products.php?page=99999
+[PASS] Catalog query products.php?page=-1
+[PASS] Catalog query products.php?q%5B%5D=Rice
+[PASS] Catalog query products.php?q=%27%20OR%201%3D1--
+[PASS] Zero search is filtered and array aisle query is handled safely
+[PASS] Map highlights product aisles beyond the original eight
+[PASS] Destructive database importer is inaccessible over HTTP
+[PASS] Anonymous role guard admin/dashboard.php
+[PASS] Anonymous role guard admin/products.php
+[PASS] Anonymous role guard admin/staff.php
+[PASS] Anonymous role guard admin/delete-product.php
+[PASS] Anonymous role guard employee/dashboard.php
+[PASS] Anonymous role guard employee/stock-update.php
+[PASS] Missing detail and invoice redirect safely
+[PASS] CSRF missing and array tokens reject without mutation
+[PASS] Cart rejects zero, negative, malformed and excessive additions
+[PASS] Cart adds, updates, removes and isolates visitors
+[PASS] Checkout commits actual HTTP order, snapshots and stock exactly once
+[PASS] Checkout rejects insufficient stock and rolls back all order writes
+[PASS] Checkout rejects corrupt nonpositive cart quantities
+[PASS] Invalid checkout customer fields preserve cart and database state
+[PASS] All login forms preserve password spaces and display failures immediately
+[PASS] Valid logins and employee/admin role separation
+[PASS] Admin page dashboard.php
+[PASS] Admin page products.php?q=Rice
+[PASS] Admin page products.php?page=999999
+[PASS] Admin page categories.php
+[PASS] Admin page staff.php
+[PASS] Admin page aisles.php
+[PASS] Admin page bills.php
+[PASS] Admin page reports.php
+[PASS] Admin page add-product.php
+[PASS] Admin page edit-product.php?id=3
+[PASS] Employee page dashboard.php
+[PASS] Employee page stock-update.php?id=3
+[PASS] Employee page location-editor.php?id=3
+[PASS] Employee page bills.php
+[PASS] Employee page reports.php
+[PASS] Category report counts stock once across repeated product sales
+[PASS] Admin category and product create/edit/delete plus dependency guard
+[PASS] Employee stock and location changes persist audit records
+[PASS] Staff CRUD, password hashing, inactive login and self-delete guard
+[PASS] Product form rejects negative/fractional stock and invalid category
+[PASS] Duplicate category and staff edits report errors without database changes
+[PASS] Inactive categories disappear and cannot be added or checked out
+[PASS] Stock becoming unavailable removes an updated cart line
+[PASS] Deactivated staff session loses protected access immediately
+[PASS] Server log contains no PHP runtime errors
+Disposable database removed.
+Results: 65 passed, 0 failed.

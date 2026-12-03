@@ -1,0 +1,282 @@
+/* ========================================================
+   Main Application Stylesheet & Supermarket Layouts
+   Grocery Finder Supermarket System
+   ======================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('claymorphism.css');
+
+/* Supermarket Storefront Brand Logo */
+.brand-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--clay-primary-dark);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+.brand-logo i {
+  color: var(--clay-accent);
+}
+
+/* Hero Banner Section */
+.hero-section {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(245, 158, 11, 0.08));
+  border-radius: var(--clay-radius-lg);
+  padding: 3.5rem 2rem;
+  margin: 1.5rem 0 2.5rem;
+  box-shadow: var(--clay-shadow-outer);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #064e3b;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #374151;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.hero-search-box {
+  max-width: 650px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.hero-search-box .clay-input {
+  width: 100%;
+  padding-right: 140px;
+  height: 60px;
+  font-size: 1.1rem;
+}
+
+.hero-search-box .btn-clay {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  height: 48px;
+  padding: 0 1.5rem;
+}
+
+/* Supermarket Aisle Location Card */
+.location-card {
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+  border: 2px dashed #60a5fa;
+  border-radius: var(--clay-radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--clay-shadow-outer);
+}
+
+.location-card-title {
+  color: #1e40af;
+  font-weight: 800;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.location-item {
+  background: #ffffff;
+  padding: 0.8rem;
+  border-radius: var(--clay-radius-sm);
+  box-shadow: inset 1px 1px 3px rgba(0,0,0,0.05);
+}
+
+.location-item label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #64748b;
+  display: block;
+  font-weight: 700;
+}
+
+.location-item span {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* Visual Supermarket Floor Plan Grid Map */
+.supermarket-map {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  background: #ffffff;
+  padding: 1.2rem;
+  border-radius: var(--clay-radius-md);
+  box-shadow: inset 2px 2px 6px rgba(0,0,0,0.05);
+  margin-top: 1rem;
+}
+
+.map-aisle {
+  border: 2px solid #e2e8f0;
+  border-radius: var(--clay-radius-sm);
+  padding: 1rem;
+  text-align: center;
+  background: #f8fafc;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.map-aisle.active-aisle {
+  background: #dcfce7;
+  border-color: #22c55e;
+  color: #15803d;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+  transform: scale(1.03);
+}
+
+/* Product Card Styling */
+.product-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-img-wrapper {
+  height: 190px;
+  border-radius: var(--clay-radius-sm);
+  overflow: hidden;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  box-shadow: inset 2px 2px 4px rgba(0,0,0,0.04);
+}
+
+.product-img-wrapper img {
+  max-height: 160px;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img-wrapper img {
+  transform: scale(1.08);
+}
+
+.product-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--clay-text-main);
+  margin-bottom: 0.4rem;
+
+  /* Line clamp 2 lines */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 2.8em;
+}
+
+.product-price {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--clay-primary-dark);
+}
+
+/* Printable Bill / Invoice Styles */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print, header, footer, .btn-clay, .clay-navbar {
+    display: none !important;
+  }
+  .invoice-paper {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+}
+
+.invoice-paper {
+  background: #ffffff;
+  border-radius: var(--clay-radius-md);
+  box-shadow: var(--clay-shadow-card);
+  padding: 2.5rem;
+  border: 2px solid rgba(0,0,0,0.05);
+  max-width: 800px;
+  margin: 2rem auto;
+}
+
+/* Admin Sidebar Layout */
+.admin-layout {
+  display: flex;
+  min-height: calc(100vh - 120px);
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.admin-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--clay-card-bg);
+  border-radius: var(--clay-radius-md);
+  box-shadow: var(--clay-shadow-card);
+  padding: 1.5rem 1rem;
+  border: 2px solid rgba(255,255,255,0.8);
+}
+
+.admin-sidebar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.admin-sidebar-nav li {
+  margin-bottom: 0.5rem;
+}
+
+.admin-sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: var(--clay-radius-sm);
+  color: var(--clay-text-main);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.admin-sidebar-nav a:hover, .admin-sidebar-nav a.active {
+  background: var(--clay-primary);
+  color: #ffffff;
+  transform: translateX(4px);
+  box-shadow: 4px 4px 10px rgba(16, 185, 129, 0.2);
+}
+
+.admin-main-content {
+  flex-grow: 1;
+}
+
+@media (max-width: 991.98px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+  .admin-sidebar {
+    width: 100%;
+  }
+}

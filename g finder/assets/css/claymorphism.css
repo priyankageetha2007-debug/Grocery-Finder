@@ -1,0 +1,305 @@
+/* ========================================================
+   Claymorphism UI/UX Design System
+   Grocery Finder Supermarket System
+   ======================================================== */
+
+:root {
+  /* Fresh Supermarket Clay Color Palette */
+  --clay-bg: #eef4f0;
+  --clay-card-bg: #f4faf6;
+  --clay-surface: #ffffff;
+  
+  --clay-primary: #10b981;
+  --clay-primary-dark: #059669;
+  --clay-primary-light: #d1fae5;
+  
+  --clay-accent: #f59e0b;
+  --clay-accent-dark: #d97706;
+  --clay-accent-light: #fef3c7;
+  
+  --clay-danger: #ef4444;
+  --clay-danger-light: #fee2e2;
+  
+  --clay-info: #3b82f6;
+  --clay-info-light: #dbeafe;
+  
+  --clay-text-main: #1f2937;
+  --clay-text-muted: #6b7280;
+  
+  /* Claymorphism Dual Shadows */
+  --clay-shadow-outer: 8px 8px 16px rgba(0, 0, 0, 0.08), -8px -8px 16px rgba(255, 255, 255, 0.9);
+  --clay-shadow-inner: inset 2px 2px 5px rgba(255, 255, 255, 0.9), inset -2px -2px 5px rgba(0, 0, 0, 0.05);
+  --clay-shadow-card: 10px 10px 20px rgba(16, 185, 129, 0.08), -10px -10px 20px rgba(255, 255, 255, 0.95);
+  --clay-shadow-button: 6px 6px 12px rgba(16, 185, 129, 0.2), -6px -6px 12px rgba(255, 255, 255, 0.9), inset 2px 2px 4px rgba(255, 255, 255, 0.8);
+  --clay-shadow-pressed: inset 4px 4px 8px rgba(0, 0, 0, 0.12), inset -4px -4px 8px rgba(255, 255, 255, 0.8);
+  
+  --clay-radius-sm: 14px;
+  --clay-radius-md: 22px;
+  --clay-radius-lg: 30px;
+  --clay-radius-pill: 50px;
+}
+
+body {
+  background-color: var(--clay-bg);
+  color: var(--clay-text-main);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Clay Card Component */
+.clay-card {
+  background: var(--clay-card-bg);
+  border-radius: var(--clay-radius-md);
+  box-shadow: var(--clay-shadow-card);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  padding: 1.5rem;
+  position: relative;
+}
+
+.clay-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 14px 14px 28px rgba(16, 185, 129, 0.12), -14px -14px 28px rgba(255, 255, 255, 1);
+}
+
+/* Clay Buttons */
+.btn-clay {
+  background: linear-gradient(145deg, #10b981, #059669);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--clay-radius-pill);
+  padding: 0.7rem 1.6rem;
+  font-weight: 700;
+  box-shadow: var(--clay-shadow-button);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.btn-clay:hover {
+  background: linear-gradient(145deg, #34d399, #059669);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 16px rgba(16, 185, 129, 0.3), -6px -6px 12px rgba(255, 255, 255, 1);
+}
+
+.btn-clay:active, .btn-clay.active {
+  transform: translateY(2px) scale(0.98);
+  box-shadow: var(--clay-shadow-pressed);
+}
+
+.btn-clay-accent {
+  background: linear-gradient(145deg, #f59e0b, #d97706);
+}
+.btn-clay-accent:hover {
+  background: linear-gradient(145deg, #fbbf24, #d97706);
+  color: #ffffff;
+}
+
+.btn-clay-secondary {
+  background: linear-gradient(145deg, #ffffff, #eef4f0);
+  color: var(--clay-text-main);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+.btn-clay-secondary:hover {
+  background: #ffffff;
+  color: var(--clay-primary-dark);
+}
+
+.btn-clay-danger {
+  background: linear-gradient(145deg, #ef4444, #dc2626);
+  color: #ffffff;
+}
+
+.btn-clay-sm {
+  padding: 0.4rem 1rem;
+  font-size: 0.875rem;
+  border-radius: var(--clay-radius-sm);
+}
+
+/* Clay Input Controls */
+.clay-input {
+  background: var(--clay-bg);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: var(--clay-radius-pill);
+  padding: 0.8rem 1.4rem;
+  box-shadow: inset 3px 3px 6px rgba(0, 0, 0, 0.08), inset -3px -3px 6px rgba(255, 255, 255, 0.9);
+  color: var(--clay-text-main);
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.clay-input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--clay-primary);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2), inset 2px 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Clay Category Pills */
+.clay-pill {
+  background: var(--clay-card-bg);
+  border-radius: var(--clay-radius-pill);
+  padding: 0.6rem 1.2rem;
+  box-shadow: var(--clay-shadow-outer);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  color: var(--clay-text-main);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.clay-pill:hover, .clay-pill.active {
+  background: var(--clay-primary);
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 6px 6px 14px rgba(16, 185, 129, 0.3), -4px -4px 10px rgba(255, 255, 255, 0.9);
+}
+
+/* Clay Badges */
+.clay-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--clay-radius-pill);
+  font-size: 0.8rem;
+  font-weight: 700;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.06), -2px -2px 5px rgba(255, 255, 255, 0.8);
+}
+
+.badge-in-stock {
+  background: var(--clay-primary-light);
+  color: var(--clay-primary-dark);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.badge-low-stock {
+  background: var(--clay-accent-light);
+  color: var(--clay-accent-dark);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.badge-out-stock {
+  background: var(--clay-danger-light);
+  color: var(--clay-danger);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.badge-aisle {
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+}
+
+/* Clay Alerts */
+.clay-alert {
+  border-radius: var(--clay-radius-md);
+  box-shadow: var(--clay-shadow-outer);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+}
+
+.alert-success { background: #d1fae5; color: #065f46; }
+.alert-danger { background: #fee2e2; color: #991b1b; }
+.alert-warning { background: #fef3c7; color: #92400e; }
+.alert-info { background: #dbeafe; color: #1e40af; }
+
+/* Clay Navbar */
+.clay-navbar {
+  position: relative;
+  z-index: 1050;
+  background: rgba(244, 250, 246, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: var(--clay-radius-lg);
+  box-shadow: var(--clay-shadow-outer);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  padding: 0.8rem 1.5rem;
+  margin-top: 1rem;
+}
+
+.clay-navbar .dropdown-menu {
+  z-index: 1060;
+}
+
+/* Clay Stat Cards */
+.stat-card {
+  background: linear-gradient(135deg, #ffffff, var(--clay-card-bg));
+  border-radius: var(--clay-radius-md);
+  box-shadow: var(--clay-shadow-card);
+  padding: 1.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card .stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--clay-primary-light);
+  color: var(--clay-primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin: 0 auto 1rem;
+  box-shadow: inset 2px 2px 4px rgba(0,0,0,0.06), 4px 4px 10px rgba(0,0,0,0.05);
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--clay-primary-dark);
+  margin-bottom: 0.2rem;
+}
+
+/* Clay Table */
+.clay-table-container {
+  background: var(--clay-card-bg);
+  border-radius: var(--clay-radius-md);
+  box-shadow: var(--clay-shadow-card);
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+.clay-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+
+.clay-table th {
+  padding: 1rem;
+  color: var(--clay-text-muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+}
+
+.clay-table td {
+  padding: 1rem;
+  background: #ffffff;
+  border-top: 1px solid rgba(0,0,0,0.02);
+  border-bottom: 1px solid rgba(0,0,0,0.02);
+  vertical-align: middle;
+}
+
+.clay-table tr td:first-child {
+  border-top-left-radius: var(--clay-radius-sm);
+  border-bottom-left-radius: var(--clay-radius-sm);
+  border-left: 1px solid rgba(0,0,0,0.02);
+}
+
+.clay-table tr td:last-child {
+  border-top-right-radius: var(--clay-radius-sm);
+  border-bottom-right-radius: var(--clay-radius-sm);
+  border-right: 1px solid rgba(0,0,0,0.02);
+}

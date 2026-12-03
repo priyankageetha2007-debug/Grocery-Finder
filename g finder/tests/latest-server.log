@@ -1,0 +1,424 @@
+[Thu Dec  3 15:48:06 2026] PHP 8.2.12 Development Server (http://127.0.0.1:57787) started
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57790 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57790 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57790 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57791 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57791 [200]: GET /index.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57791 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57793 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57793 [200]: GET /products.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57793 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57795 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57795 [200]: GET /categories.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57795 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57797 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57797 [200]: GET /about.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57797 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57799 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57799 [200]: GET /contact.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57799 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57801 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57801 [200]: GET /cart.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57801 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57803 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57803 [200]: GET /login.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57803 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57805 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57805 [200]: GET /admin/login.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57805 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57806 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57806 [200]: GET /employee/login.php
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57806 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57807 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57807 [200]: GET /product-details.php?id=3
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57807 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57809 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57809 [200]: GET /products.php?q=Rice
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57809 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57811 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57811 [200]: GET /products.php?category=1
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57811 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57813 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57813 [200]: GET /products.php?aisle=Aisle+04
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57813 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57815 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57815 [200]: GET /products.php?q=doesnotexist_xyz
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57815 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57817 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57817 [200]: GET /products.php?page=99999
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57817 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57819 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57819 [200]: GET /products.php?page=-1
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57819 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57821 Accepted
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57821 [200]: GET /products.php?q%5B%5D=Rice
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57821 Closing
+[Thu Dec  3 15:48:06 2026] 127.0.0.1:57823 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57823 [200]: GET /products.php?q=%27%20OR%201%3D1--
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57823 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57825 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57825 [200]: GET /products.php?q=0
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57825 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57827 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57827 [200]: GET /products.php?aisle%5B%5D=x
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57827 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57829 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57829 [200]: GET /product-details.php?id=743
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57829 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57831 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57831 [404]: GET /scripts/import_db.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57831 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57832 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57832 [302]: GET /admin/dashboard.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57832 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57833 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57833 [302]: GET /admin/products.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57833 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57834 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57834 [302]: GET /admin/staff.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57834 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57835 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57835 [302]: GET /admin/delete-product.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57835 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57836 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57836 [302]: GET /employee/dashboard.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57836 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57837 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57837 [302]: GET /employee/stock-update.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57837 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57838 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57838 [302]: GET /product-details.php?id=2147483647
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57838 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57840 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57840 [302]: GET /bill.php?invoice=not-an-invoice
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57840 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57842 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57842 [400]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57842 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57844 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57844 [400]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57844 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57846 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57846 [200]: GET /products.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57846 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57848 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57848 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:57848 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55598 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55598 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55598 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55600 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55600 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55600 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55602 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55602 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55602 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55604 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55604 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55604 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55606 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55606 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55606 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55608 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55608 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55608 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55610 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55610 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55610 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55612 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55612 [200]: GET /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55612 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55614 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55614 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55614 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55616 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55616 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55616 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55618 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55618 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55618 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55620 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55620 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55620 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55622 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55622 [200]: GET /checkout.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55622 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55624 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55624 [302]: POST /checkout.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55624 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55626 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55626 [200]: GET /bill.php?invoice=GF-2026-C27137
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55626 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55628 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55628 [302]: POST /checkout.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55628 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55630 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55630 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55630 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55632 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55632 [302]: POST /checkout.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55632 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55634 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55634 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55634 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55636 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55636 [302]: POST /cart.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55636 Closing
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55638 Accepted
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55638 [302]: POST /checkout.php
+[Thu Dec  3 15:48:07 2026] 127.0.0.1:55638 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55640 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55640 [302]: POST /cart.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55640 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55642 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55642 [302]: POST /cart.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55642 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55644 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55644 [302]: POST /checkout.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55644 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55646 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55646 [302]: POST /cart.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55646 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55648 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55648 [302]: POST /cart.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55648 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55650 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55650 [302]: POST /cart.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55650 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55652 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55652 [302]: POST /checkout.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55652 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55654 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55654 [302]: POST /checkout.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55654 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55658 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55658 [302]: POST /checkout.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55658 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55660 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55660 [302]: POST /checkout.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55660 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55662 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55662 [302]: POST /checkout.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55662 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55664 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55664 [302]: POST /checkout.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55664 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55666 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55666 [302]: POST /checkout.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55666 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55668 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55668 [302]: POST /cart.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55668 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55670 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55670 [200]: GET /login.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55670 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55672 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55672 [200]: POST /login.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55672 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55674 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55674 [200]: POST /login.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55674 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55676 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55676 [302]: POST /login.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55676 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55678 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55678 [200]: GET /admin/login.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55678 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55679 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55679 [200]: POST /admin/login.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55679 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55681 Accepted
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55681 [200]: POST /admin/login.php
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55681 Closing
+[Thu Dec  3 15:48:08 2026] 127.0.0.1:55683 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55683 [302]: POST /admin/login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55683 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55685 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55685 [200]: GET /employee/login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55685 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55686 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55686 [200]: POST /employee/login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55686 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55688 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55688 [200]: POST /employee/login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55688 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55690 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55690 [302]: POST /employee/login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55690 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55692 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55692 [200]: GET /login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55692 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55694 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55694 [302]: POST /login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55694 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55696 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55696 [200]: GET /login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55696 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55698 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55698 [302]: POST /login.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55698 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55700 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55700 [302]: GET /admin/dashboard.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55700 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55702 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55702 [200]: GET /admin/dashboard.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55702 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55704 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55704 [200]: GET /admin/products.php?q=Rice
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55704 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55706 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55706 [200]: GET /admin/products.php?page=999999
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55706 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55708 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55708 [200]: GET /admin/categories.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55708 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55710 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55710 [200]: GET /admin/staff.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55710 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55712 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55712 [200]: GET /admin/aisles.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55712 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55714 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55714 [200]: GET /admin/bills.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55714 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55716 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55716 [200]: GET /admin/reports.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55716 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55718 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55718 [200]: GET /admin/add-product.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55718 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55720 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55720 [200]: GET /admin/edit-product.php?id=3
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55720 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55722 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55722 [200]: GET /employee/dashboard.php
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55722 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55724 Accepted
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55724 [200]: GET /employee/stock-update.php?id=3
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55724 Closing
+[Thu Dec  3 15:48:09 2026] 127.0.0.1:55726 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55726 [200]: GET /employee/location-editor.php?id=3
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55726 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55728 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55728 [200]: GET /employee/bills.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55728 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55730 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55730 [200]: GET /employee/reports.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55730 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55732 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55732 [302]: POST /cart.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55732 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55734 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55734 [302]: POST /checkout.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55734 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55736 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55736 [200]: GET /admin/reports.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55736 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55738 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55738 [302]: POST /admin/categories.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55738 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55740 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55740 [302]: POST /admin/add-product.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55740 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55742 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55742 [302]: POST /admin/categories.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55742 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55744 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55744 [302]: POST /admin/edit-product.php?id=1070
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55744 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55746 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55746 [302]: POST /admin/delete-product.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55746 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55748 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55748 [302]: POST /admin/categories.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55748 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55750 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55750 [302]: POST /admin/categories.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55750 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55752 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55752 [302]: POST /employee/stock-update.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55752 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55754 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55754 [302]: POST /employee/stock-update.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55754 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55756 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55756 [302]: POST /employee/location-editor.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55756 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55758 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55758 [302]: POST /admin/staff.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55758 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55760 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55760 [302]: POST /admin/staff.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55760 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55762 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55762 [200]: GET /login.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55762 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55764 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55764 [200]: POST /login.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55764 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55766 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55766 [302]: POST /admin/staff.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55766 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55768 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55768 [302]: POST /admin/staff.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55768 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55770 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55770 [200]: POST /admin/add-product.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55770 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55772 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55772 [200]: POST /admin/add-product.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55772 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55774 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55774 [200]: POST /admin/add-product.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55774 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55776 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55776 [200]: POST /admin/add-product.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55776 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55778 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55778 [200]: POST /admin/add-product.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55778 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55780 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55780 [200]: POST /admin/add-product.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55780 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55782 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55782 [200]: POST /admin/edit-product.php?id=3
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55782 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55784 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55784 [302]: POST /admin/categories.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55784 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55786 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55786 [302]: POST /admin/staff.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55786 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55788 Accepted
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55788 [302]: POST /cart.php
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55788 Closing
+[Thu Dec  3 15:48:10 2026] 127.0.0.1:55790 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55790 [302]: POST /cart.php
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55790 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55792 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55792 [200]: GET /products.php?category=1
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55792 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55794 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55794 [302]: GET /product-details.php?id=3
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55794 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55796 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55796 [302]: POST /checkout.php
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55796 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55798 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55798 [302]: POST /cart.php
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55798 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55800 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55800 [302]: POST /cart.php
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55800 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55802 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55802 [302]: POST /cart.php
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55802 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55804 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55804 [302]: POST /cart.php
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55804 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55806 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55806 [302]: POST /cart.php
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55806 Closing
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55808 Accepted
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55808 [302]: GET /employee/dashboard.php
+[Thu Dec  3 15:48:11 2026] 127.0.0.1:55808 Closing

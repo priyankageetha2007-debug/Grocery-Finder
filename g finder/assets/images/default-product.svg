@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="24" fill="#f0fdf4"/>
+  <rect x="2" y="2" width="196" height="196" rx="22" fill="none" stroke="#bbf7d0" stroke-width="3"/>
+  <path d="M60 70 L140 70 L130 130 C129 135 125 138 120 138 L80 138 C75 138 71 135 70 130 Z" fill="#dcfce7" stroke="#16a34a" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M75 70 Q75 45 100 45 Q125 45 125 70" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="85" cy="160" r="8" fill="#16a34a"/>
+  <circle cx="115" cy="160" r="8" fill="#16a34a"/>
+  <text x="100" y="110" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#15803d" text-anchor="middle">GROCERY</text>
+</svg>
