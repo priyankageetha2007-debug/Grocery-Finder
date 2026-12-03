@@ -1,4 +1,4 @@
-# Grocery-Finder
+
 # Grocery Finder in Supermarket Web Application
 
 A 3-tier, production-ready supermarket product-finder, navigation, and shopping system built with **PHP 8.x**, **MySQL**, **Bootstrap 5**, and a modern **Claymorphism UI/UX** design system.
