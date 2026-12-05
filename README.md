@@ -43,9 +43,9 @@ C:\xampp\htdocs\g finder\
 
 ### 4. Running the Application
 Open your web browser and visit:
-- **Public Storefront**: `http://localhost/g%20finder/`
-- **Employee Portal**: `http://localhost/g%20finder/employee/login.php`
-- **Admin Portal**: `http://localhost/g%20finder/admin/login.php`
+- **Public Storefront**: `http://localhost:8080/g_finder/`
+- **Employee Portal**: `http://localhost:8080/g_finder/employee/login.php`
+- **Admin Portal**: `http://localhost:8080/g_finder/admin/login.php`
 
 ---
 
